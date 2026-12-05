@@ -11,6 +11,7 @@ theme:
   features:
     - content.code.copy
     - navigation.tabs
+    - toc.integrate
 
 markdown_extensions:
   - pymdownx.highlight

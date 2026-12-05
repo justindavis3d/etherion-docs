@@ -107,3 +107,98 @@ body {
     text-shadow: 0 0 14px rgba(154, 90, 255, 0.9), 0 0 24px rgba(154, 90, 255, 0.5);
   }
 }
+
+
+
+/* ---------- Distant Shadows pages: muted orange, grey and white ----------
+   extra.js adds the class "ds-theme" on every page under /distant-shadows/.
+   Everything below only applies there. Other products keep the green theme. */
+/* Set on the body too, because the theme sets its own colours there */
+.ds-theme,
+.ds-theme [data-md-color-scheme],
+.ds-theme [data-md-color-primary] {
+  --md-primary-fg-color: #b8622e;
+  --md-primary-fg-color--light: #d98a55;
+  --md-primary-fg-color--dark: #8f4a24;
+  --md-accent-fg-color: #e8ab7e;
+  --md-typeset-a-color: #dd8e58;
+  --md-default-bg-color: #191919;
+  --md-code-bg-color: #262626;
+  --md-footer-bg-color: #141414;
+  --md-footer-bg-color--dark: #101010;
+}
+
+/* Orange title bar and tabs */
+.ds-theme .md-header {
+  background: linear-gradient(90deg, #b8622e, #8f4a24);
+}
+
+.ds-theme .md-tabs {
+  background-color: #8f4a24;
+}
+
+/* Same darkness as the other pages, but grey instead of blue-grey */
+.ds-theme body {
+  background: linear-gradient(170deg, #171717, #222222);
+  background-attachment: fixed;
+}
+
+/* Hovered links go light orange instead of purple */
+.ds-theme .md-typeset a:hover {
+  color: #e8ab7e;
+}
+
+
+
+/* More space above and below the lines between sections */
+.ds-theme .md-typeset hr {
+  margin: 3.5em 0;
+}
+
+
+
+/* Clicking a heading in the side menu glides to it instead of jumping */
+html.ds-theme {
+  scroll-behavior: smooth;
+}
+
+
+
+/* Left menu: page titles bold, the page's own headings under them in italics */
+.ds-theme .md-nav--primary .md-nav__link {
+  font-weight: 700;
+}
+
+.ds-theme .md-nav--primary .md-nav--secondary .md-nav__link {
+  font-weight: 400;
+  font-style: italic;
+  color: #d9b49a;
+}
+
+/* Hover: the brighter link orange */
+.ds-theme .md-nav--primary .md-nav--secondary .md-nav__link:hover {
+  color: #e8ab7e;
+}
+
+/* The heading you are reading: bright orange and bold so it stands out */
+.ds-theme .md-nav--primary .md-nav--secondary .md-nav__link--active {
+  color: #ff9a4a;
+  font-weight: 700;
+}
+
+/* The page you are on: bright orange title in the left menu */
+.ds-theme .md-nav--primary .md-nav__link--active {
+  color: #ff9a4a;
+}
+
+/* Next page button at the bottom of each page */
+.ds-theme .md-typeset .md-button--primary {
+  margin-top: 1em;
+}
+
+.ds-theme .md-typeset .md-button--primary:hover,
+.ds-theme .md-typeset .md-button--primary:focus {
+  background-color: #d9783e;
+  border-color: #d9783e;
+  color: #ffffff;
+}

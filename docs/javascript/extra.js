@@ -1,3 +1,9 @@
+// Distant Shadows pages get their own orange, black and white theme (see extra.css)
+if (window.location.pathname.indexOf("/distant-shadows/") !== -1) {
+  document.documentElement.classList.add("ds-theme");
+}
+
+
 // Makes the header logo link to the external Etherion Designs website
 document.addEventListener("DOMContentLoaded", function () {
   var logo = document.querySelector(".md-header__button.md-logo");
