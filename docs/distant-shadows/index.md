@@ -1,4 +1,4 @@
-# Distant Shadows for URP
+# Distant Shadows URP Documentation
 
 Thank you for buying **Distant Shadows**! Your support is what lets us keep improving it.
 

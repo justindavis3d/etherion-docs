@@ -11,14 +11,12 @@
             "id": "c0231c3e8d979020",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "docs/distant-shadows/2 Materials.md",
-                "mode": "source",
-                "source": false
+                "file": "docs/assets/thumbnails/goblin.webp"
               },
-              "icon": "lucide-file",
-              "title": "2 Materials"
+              "icon": "lucide-image",
+              "title": "goblin"
             }
           }
         ]
@@ -96,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/distant-shadows/2 Materials.md",
+                "file": "docs/assets/thumbnails/goblin.webp",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,9 +182,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "c0231c3e8d979020",
+  "active": "8e6d138d277bc190",
   "lastOpenFiles": [
+    "docs/assets/thumbnails/ps29F6.tmp",
+    "docs/assets/thumbnails/psE8B1.tmp",
+    "docs/assets/thumbnails/psAB9C.tmp",
+    "docs/assets/thumbnails/ps14A0.tmp",
+    "docs/assets/thumbnails/etherion-foliage-plugin-assets/errors.txt",
+    "docs/assets/thumbnails/etherion-foliage-plugin-assets",
+    "docs/assets/thumbnails/ps3F14.tmp",
+    "docs/assets/thumbnails/ps7904.tmp",
+    "docs/assets/thumbnails/etherion-foliage-plugin.webp",
+    "docs/assets/thumbnails/distant-shadows.webp",
+    "docs/distant-shadows/index.md",
+    "docs/assets/thumbnails/goblin.webp",
+    "docs/assets/thumbnails",
+    "docs/etherion-foliage-plugin.md",
     "docs/distant-shadows/1 Getting Started.md",
+    "docs/distant-shadows/images/add-distantshadowsmanager-component.webp",
+    "docs/distant-shadows/2 Materials.md",
     "docs/distant-shadows/5 Troubleshooting.md",
     "docs/distant-shadows/4 Advanced.md",
     "docs/distant-shadows/3 Moving Objects.md",
@@ -195,32 +209,18 @@
     "docs/distant-shadows/5 Advanced.md",
     "docs/distant-shadows/4 Moving Objects.md",
     "docs/distant-shadows/3 What Casts Shadows.md",
-    "docs/distant-shadows/2 Materials.md",
     "docs/distant-shadows/images/ps72F7.tmp",
     "docs/distant-shadows/images/psEE3A.tmp",
     "docs/distant-shadows/images/dynamic-shadow-when-it-changes.webp",
-    "docs/distant-shadows/images/ps5772.tmp",
     "docs/distant-shadows/images/dynamic-shadow-every-frame.webp",
     "docs/distant-shadows/images/dynamic-shadow-updates.webp",
-    "docs/distant-shadows/images/ps4568.tmp",
     "docs/distant-shadows/images/add-dynamic-shadow-component.webp",
-    "docs/distant-shadows/images/psACFB.tmp",
-    "docs/distant-shadows/images/psBDBD.tmp",
     "docs/distant-shadows/images/leaf-texture-names.webp",
-    "docs/distant-shadows/images/psC0CF.tmp",
-    "docs/distant-shadows/images/ps7898.tmp",
-    "docs/distant-shadows/images/psC6.tmp",
-    "docs/distant-shadows/images/ps9190.tmp",
     "docs/distant-shadows/4 Troubleshooting.md",
     "docs/distant-shadows/3 Advanced.md",
     "docs/distant-shadows/2 Casters and Moving Objects.md",
-    "docs/distant-shadows/images/add-distantshadowsmanager-component.webp",
     "docs/distant-shadows/images/create-empty-gameobject.webp",
-    "docs/distant-shadows/index.md",
     "docs/goblin/1 Installation.md",
-    "docs/distant-shadows/images/what-casts-shadows.webp",
-    "docs/distant-shadows/images/unityevent-startmoving.webp",
-    "docs/distant-shadows/images/unity-version-shaders.webp",
     "docs/goblin/5 Saving and Scripting.md",
     "docs/goblin/4 Customization Menu.md",
     "docs/goblin/6 Troubleshooting.md",
@@ -229,8 +229,6 @@
     "docs/goblin/2 Using Goblins with Your AI.md",
     "docs/goblin/3 Adding Goblins to Your Game.md",
     "docs/goblin/2 Demo Scenes.md",
-    "docs/goblin/7 Troubleshooting.md",
-    "docs/goblin/6 Saving and Scripting.md",
-    "docs/goblin/5 Random Goblins.md"
+    "docs/goblin/7 Troubleshooting.md"
   ]
 }

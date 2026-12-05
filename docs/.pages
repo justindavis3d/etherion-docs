@@ -1,6 +1,7 @@
 nav:
+  - Home: index.md
   - Etherion Foliage Plugin:
-    - index.md
+    - etherion-foliage-plugin.md
     - Foliage Physics
     - Creating Custom Foliage
     - Advanced Features

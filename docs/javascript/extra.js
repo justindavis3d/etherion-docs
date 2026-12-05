@@ -4,12 +4,28 @@ if (window.location.pathname.indexOf("/distant-shadows/") !== -1) {
 }
 
 
-// Makes the header logo link to the external Etherion Designs website
+// Header: the logo and the site title link to the documentation home page.
+// The tabs bar gets a "Back to Etherion Designs" link on the right.
 document.addEventListener("DOMContentLoaded", function () {
   var logo = document.querySelector(".md-header__button.md-logo");
-  if (logo) {
-    logo.setAttribute("href", "https://www.etheriondesigns.com");
-    logo.setAttribute("target", "_blank");
+  var home = logo ? logo.getAttribute("href") : "/";   // MkDocs points the logo at the site root
+
+  var title = document.querySelector(".md-header__title .md-header__topic:first-child .md-ellipsis");
+  if (title && !title.closest("a")) {
+    var link = document.createElement("a");
+    link.setAttribute("href", home);
+    link.style.color = "inherit";
+    title.parentNode.insertBefore(link, title);
+    link.appendChild(title);
+  }
+
+  var tabs = document.querySelector(".md-tabs .md-grid");
+  if (tabs && !tabs.querySelector(".md-tabs__back")) {
+    var back = document.createElement("a");
+    back.className = "md-tabs__back";
+    back.setAttribute("href", "https://www.etheriondesigns.com");
+    back.textContent = "Back to Etherion Designs";
+    tabs.appendChild(back);
   }
 });
 
