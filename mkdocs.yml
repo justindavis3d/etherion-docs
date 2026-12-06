@@ -1,4 +1,5 @@
 site_name: Etherion Designs Documentation
+site_url: https://docs.etheriondesigns.com/
 
 theme:
   name: material

@@ -8,6 +8,7 @@
 |---|---|
 | No sun was found | Add a Directional Light to the scene, or assign one to **Sun** |
 | Nothing casts distant shadows | The scene search found nothing. Check **Caster Mode**, **Caster Layers** or **Caster Tags**, and **Ignore Objects Shorter Than** |
+| Moon is not a Directional Light | Assign a Directional Light to **Moon**, or leave it empty |
 | Caster Shader is missing | Assign `Shaders/DistantShadowsCaster` to the **Caster Shader** field that appears under it |
 | Deferred Shader is missing | Assign `Shaders/DistantShadowsDeferred` to the **Deferred Shader** field that appears under it |
 
@@ -21,6 +22,7 @@
 | An object casts no distant shadow | In Auto mode it may be filtered out: shorter than **Ignore Objects Shorter Than**, **Cast Shadows** off, a Rigidbody or Animator on it or a parent, a transparent material, or a layer not in **Caster Layers**. Skinned meshes never cast |
 | A spawned or moved object has no shadow, or leaves its old one behind | Add the **Distant Shadows Dynamic Shadow** component, or call `RefreshAll()`. See [Objects that spawn or change](<4 Moving Objects.md#objects-that-spawn-or-change>) |
 | Tree leaves cast solid blocks, or no shadow | See [Trees and leaves](<3 What Casts Shadows.md#trees-and-leaves>) |
+| The moon casts no distant shadows | Drag the moon's Directional Light into **Moon** on the manager, and disable the Sun light or set its Intensity to 0 at night. See [A moon at night](<5 Advanced.md#a-moon-at-night>) |
 | It works in the Editor but not in a build | The status box must say **Ready.** on the manager in the scene that is built |
 
 ---
@@ -52,7 +54,7 @@
 
 ## Known limits
 
-- Sun only: one Directional Light. No point or spot light shadows.
+- One Directional Light at a time: the sun, or the moon at night. The sun and the moon can't both cast shadows in the same frame. No point or spot light shadows.
 - Skinned meshes (characters) don't cast distant shadows. Mesh Renderers, Unity Terrain and terrain trees do.
 - Wind and other vertex animation are not applied to distant shadows.
 - Up to 32 moving objects get a sharp shadow of their own. Others are blockier, and very small or very far ones get none.

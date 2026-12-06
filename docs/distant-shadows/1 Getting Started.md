@@ -40,6 +40,8 @@ Your materials stay linked. Do this again whenever you move the project to a new
 
 The sun and the camera are found for you: the Sun Source from the Lighting window (or the brightest Directional Light) and the Main Camera.
 
+If your day-night cycle uses a second Directional Light for the moon, see [A moon at night](<5 Advanced.md#a-moon-at-night>).
+
 ---
 
 ## 4. Pick quality and distance

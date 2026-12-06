@@ -35,3 +35,8 @@ Follow the pages in order. Each one builds on the one before.
 ## Need help?
 
 Check [Troubleshooting](<6 Troubleshooting.md>) first. For the fastest help, join our [support Discord](http://dsc.gg/etheriondesigns), or use the [contact form](https://www.etheriondesigns.com/contact).
+
+---
+
+[Distant Shadows URP website →](https://www.etheriondesigns.com/distantshadowsurp){ .md-button .md-button--primary target="_blank" }
+[Unity Asset Store →](https://assetstore.unity.com/packages/tools/level-design/distant-shadows-urp-431866){ .md-button .md-button--primary target="_blank" }

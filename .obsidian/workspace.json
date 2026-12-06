@@ -11,12 +11,14 @@
             "id": "c0231c3e8d979020",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "docs/assets/thumbnails/goblin.webp"
+                "file": "docs/distant-shadows/index.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "goblin"
+              "icon": "lucide-file",
+              "title": "index"
             }
           }
         ]
@@ -94,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/assets/thumbnails/goblin.webp",
+                "file": "docs/distant-shadows/index.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -182,8 +184,10 @@
       "bases:Create new base": false
     }
   },
-  "active": "8e6d138d277bc190",
+  "active": "c0231c3e8d979020",
   "lastOpenFiles": [
+    "docs/distant-shadows/1 Getting Started.md",
+    "docs/assets/thumbnails/goblin.webp",
     "docs/assets/thumbnails/ps29F6.tmp",
     "docs/assets/thumbnails/psE8B1.tmp",
     "docs/assets/thumbnails/psAB9C.tmp",
@@ -195,10 +199,8 @@
     "docs/assets/thumbnails/etherion-foliage-plugin.webp",
     "docs/assets/thumbnails/distant-shadows.webp",
     "docs/distant-shadows/index.md",
-    "docs/assets/thumbnails/goblin.webp",
     "docs/assets/thumbnails",
     "docs/etherion-foliage-plugin.md",
-    "docs/distant-shadows/1 Getting Started.md",
     "docs/distant-shadows/images/add-distantshadowsmanager-component.webp",
     "docs/distant-shadows/2 Materials.md",
     "docs/distant-shadows/5 Troubleshooting.md",
@@ -210,7 +212,6 @@
     "docs/distant-shadows/4 Moving Objects.md",
     "docs/distant-shadows/3 What Casts Shadows.md",
     "docs/distant-shadows/images/ps72F7.tmp",
-    "docs/distant-shadows/images/psEE3A.tmp",
     "docs/distant-shadows/images/dynamic-shadow-when-it-changes.webp",
     "docs/distant-shadows/images/dynamic-shadow-every-frame.webp",
     "docs/distant-shadows/images/dynamic-shadow-updates.webp",

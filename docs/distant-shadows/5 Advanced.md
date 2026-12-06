@@ -73,6 +73,26 @@ If shadows lag behind a fast sun or move in visible steps, set **Updates Per Sec
 
 ---
 
+## A moon at night
+
+If one Directional Light plays both the sun and the moon, you don't need to do anything. Distant shadows already follow it.
+
+If you use a second Directional Light for the moon, drag it into **Moon** on the manager (under Setup). Distant shadows then follow whichever of the two lights is URP's main light:
+
+| Your lights | Distant shadows are drawn for |
+|---|---|
+| The Sun light is disabled, or its Intensity is 0 | The Moon |
+| The Moon light is disabled, or its Intensity is 0 | The Sun |
+| Both are lit | The one set as the Sun Source in **Window > Rendering > Lighting > Environment**. If neither is, the one with the higher Intensity |
+
+A line under the Moon field shows which light the shadows are drawn for right now.
+
+When the shadows change from one light to the other, every level is redrawn. This takes about 1 second at 60 FPS with the default Build Frames of 16. Until it finishes, **Shadow When Sun Is Down** applies.
+
+URP gives shadows to one Directional Light at a time, its main light. So the sun and the moon can't both cast shadows in the same frame, in URP's own shadows or in distant shadows. Every setting that mentions the sun applies to the moon in the same way.
+
+---
+
 ## Scripting
 
 Namespace `Etherion.DistantShadows`.
@@ -83,6 +103,7 @@ manager.showDistantShadows = false;      // off or on instantly
 manager.shadowStrength = 0.8f;           // look settings can be set at any time
 manager.SetQuality(DistantShadowsManager.QualityLevel.Medium);   // for a graphics options menu
 manager.RefreshAll();                    // search the scene again and redraw (one slower frame)
+Light light = manager.ActiveLight;       // the light the shadows are drawn for right now (Sun or Moon)
 
 // Tell every manager that something changed
 DistantShadowsManager.NotifyChanged();         // redraw every level, spread over frames
@@ -117,6 +138,7 @@ Every setting has a tooltip. Settings that do nothing with your current choices 
 | Setting | What it does |
 |---|---|
 | Sun | The Directional Light that acts as the sun. Leave it empty to use the Sun Source from the Lighting window or, if none is set, the brightest Directional Light |
+| Moon | Optional. A second Directional Light that acts as the moon. Leave it empty if the scene has no moon, or if one light plays both parts. See [A moon at night](#a-moon-at-night) |
 | Follow Camera | The camera the distant shadows are centred on. Leave it empty to use the Main Camera |
 | Show Distant Shadows | Instant on or off, for comparisons |
 
